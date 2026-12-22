@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lettre de Poudlard pour Margaux</title>
+<meta name="claude:search" content="Jeu de piste en ligne sur le thème de Harry Potter. Il faut saisir un mot de passe pour ouvrir la lettre, puis résoudre quatre énigmes pour débloquer un cadeau. Ambiance parchemin et bougies, sur fond de nuit bleue. Proche d’une chasse au trésor ou d’une escape game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=IM+Fell+English:ital@0;1&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true">
+<img src="images/poudlard.jpg" alt="">
+</div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <h1>Une lettre de Poudlard<br>est arrivée pour Margaux</h1>
+
+  <section id="gate" class="parch" style="margin-top:70px">
+    <div class="seal" aria-hidden="true">⚡</div>
+    <p class="center">Cette lettre est scellée par magie. Prononce le mot de passe pour la briser.</p>
+    <label for="code">Mot de passe</label>
+    <input id="code" type="text" autocomplete="off" autocapitalize="characters" placeholder="Écris-le ici">
+    <div class="center"><button id="open">Briser le sceau</button></div>
+    <p id="gate-msg" class="msg center" role="status"></p>
+  </section>
+
+  <section id="game" class="hidden">
+    <div class="progress" id="progress" aria-label="Progression"></div>
+    <div class="parch" style="margin-top:70px">
+      <div class="seal" aria-hidden="true">🪄</div>
+      <p id="q"></p>
+      <label for="ans">Ta réponse</label>
+      <input id="ans" type="text" autocomplete="off" placeholder="Écris ta réponse">
+      <div class="center"><button id="send">Lancer le sort</button></div>
+      <p id="msg" class="msg center" role="status"></p>
+    </div>
+    <div id="collection" aria-label="Ta collection d’objets magiques"></div>
+  </section>
+
+  <section id="final" class="hidden">
+    <div class="parch final" style="margin-top:70px">
+      <div class="seal" aria-hidden="true">🏆</div>
+      <h2>Bravo, Margaux !</h2>
+      <p class="center">Les quatre épreuves sont réussies. Le Choixpeau est formel : tu as droit à ton cadeau.</p>
+      <p class="center"><strong>Va l’ouvrir dès maintenant !</strong></p>
+    </div>
+    <div id="collection2" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
