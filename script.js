@@ -2,10 +2,10 @@
   // ===== À PERSONNALISER =====
   var ACCESS_CODE = "LUMOS";
   var RIDDLES = [
-    { q: "Pour ouvrir une porte verrouillée, un sorcier lance un sort qui commence par « Alo… ». Quel est ce sort ?", a: ["alohomora"], relic: "🗝️" },
-    { q: "Harry reçoit pour ses 11 ans une chouette blanche comme la neige. Comment s’appelle-t-elle ?", a: ["hedwige"], relic: "🦉" },
-    { q: "Quelle maison de Poudlard a pour emblème un serpent et pour fondateur Salazar ?", a: ["serpentard"], relic: "🐍" },
-    { q: "Au Quidditch, quelle minuscule balle dorée et ailée l’Attrapeur doit-il saisir pour finir le match ?", a: ["vifdor", "vifdòr"], relic: "✨" }
+    { q: "Pour ouvrir une porte verrouillée, un sorcier lance un sort qui commence par « Alo… ». Quel est ce sort ?", a: ["alohomora","Alohomora"], relic: "🗝️" },
+    { q: "Je suis né d'une âme brisée, je protège ce qui ne devrait pas mourir, que suis-je ?", a: ["Horcruxe","horcruxe"], relic: "🦉" },
+    { q: "Mes gardiens se nourrissent de la peur, que suis-je ?", a: ["Azkaban", "azkaban"], relic: "🐍" },
+    { q: "Je me souviens sans mémoire, qui suis-je ?", a: ["Pensine", "pensine"], relic: "✨" }
   ];
   // ===========================
 
