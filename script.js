@@ -12,8 +12,8 @@
   var $ = function(id){return document.getElementById(id)};
   var step = 0;
   function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
-  function save(){try{localStorage.setItem('hp-margaux-step',String(step))}catch(e){}}
-  function load(){try{var v=localStorage.getItem('hp-margaux-step');return v===null?-1:parseInt(v,10)}catch(e){return -1}}
+  function save(){}
+  function load(){try{localStorage.removeItem('hp-margaux-step')}catch(e){}return -1}
   function sparks(){
     for(var i=0;i<24;i++){(function(i){setTimeout(function(){
       var s=document.createElement('div');s.className='spark';
